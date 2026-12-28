@@ -49,3 +49,10 @@ def compute_validation(ListExpression):
             return ListExpression[0] + ListExpression[2]
     elif ListExpression[1] == '-':
             return ListExpression[0] - ListExpression[2]"""
+
+print(int('b'))
+
+"""for j in expression_tokenized:
+        if isinstance(j, int) and j not in nums:
+            print("this expression isn't correct, please try again")
+            return False"""
