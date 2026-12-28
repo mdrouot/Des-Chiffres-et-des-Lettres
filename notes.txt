@@ -3,3 +3,4 @@ bonus:
     pouvoir choisir combien de manches on joue 
 
 relire tout le code pour bien le mettre au propre (PEP8)
+écrire dans le readme qu'on a fais plus de fonctions que seulement celles des consignes pour que ce soir plus claire
