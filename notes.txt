@@ -2,4 +2,4 @@ bonus:
     potentiellement faire un mode 1 joueur et un mode à deux
     pouvoir choisir combien de manches on joue 
 
-ecrire dans le README qu'on prend l'hypothèse que les expressions sont notées comme sur le vrais jeu ( une expression à la suite)
+relire tout le code pour bien le mettre au propre (PEP8)
